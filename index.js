@@ -3,7 +3,7 @@ const mineflayer = require('mineflayer');
 // ---------------- Config ----------------
 const HOST = 'stablesmp-dt.mcsh.gg';
 const PORT = 25565;
-const VERSION = '1.21.4';
+const VERSION = '26.2';
 const BOT_NAMES = ['God_Of_War', 'Wemmbu', 'SpokeIsHere', 'FlameFrags', 'NightingGale', 'ParrotX'];
 
 const PHYSICS_DELAY = 10000;            // wait after spawn before moving
